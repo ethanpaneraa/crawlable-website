@@ -13,7 +13,7 @@ About every 45 minutes, a GitHub Actions workflow changes the site and deploys i
 - deletes 1–2 pages
 - updates the home page and the list of all pages
 
-Each generated page has at least 5,000 words. GitHub can delay or occasionally skip scheduled runs.
+Each generated page has at least 5,000 words. The workflow checks every 15 minutes and only changes the site if the last change is at least 40 minutes old, so most scheduled runs do nothing. GitHub can delay or skip scheduled runs.
 
 ## Checking a crawl
 
