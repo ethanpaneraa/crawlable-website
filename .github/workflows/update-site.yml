@@ -13,22 +13,17 @@ on:
   push:
     branches: [main]
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
 concurrency:
   group: update-site
   cancel-in-progress: false
 
 jobs:
-  update-and-deploy:
+  update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: read
     steps:
       - uses: actions/checkout@v7
         with:
@@ -50,5 +45,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: .
+
+  # A separate job, because deploying right after the upload can fail with
+  # "No artifacts named github-pages" while GitHub is still listing the artifact.
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
