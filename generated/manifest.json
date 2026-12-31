@@ -9,14 +9,6 @@
       "revision": 1
     },
     {
-      "file": "page-40c6c861.html",
-      "title": "The repair crew 40c6c861",
-      "token": "tok-0d45507493a0",
-      "created": "2026-12-31T18:57:03Z",
-      "updated": "2026-12-31T18:57:03Z",
-      "revision": 1
-    },
-    {
       "file": "page-d9578f2e.html",
       "title": "The harbor office d9578f2e",
       "token": "tok-916ae75323cb",
@@ -27,18 +19,18 @@
     {
       "file": "page-e1bb506e.html",
       "title": "A retired surveyor e1bb506e",
-      "token": "tok-5dd05049dfed",
+      "token": "tok-9e8d1f9fbde6",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2026-12-31T18:57:03Z",
-      "revision": 1
+      "updated": "2026-12-31T23:53:43Z",
+      "revision": 2
     },
     {
       "file": "page-471c1ed9.html",
       "title": "The harbor office 471c1ed9",
-      "token": "tok-93d3777abde4",
+      "token": "tok-79154c6e9b34",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2026-12-31T18:57:03Z",
-      "revision": 1
+      "updated": "2026-12-31T23:53:43Z",
+      "revision": 2
     },
     {
       "file": "page-4c41a3e9.html",
@@ -47,9 +39,62 @@
       "created": "2026-12-31T18:57:03Z",
       "updated": "2026-12-31T18:57:03Z",
       "revision": 1
+    },
+    {
+      "file": "page-2a40bf4a.html",
+      "title": "A retired surveyor 2a40bf4a",
+      "token": "tok-9f6eee77a6e8",
+      "created": "2026-12-31T23:53:43Z",
+      "updated": "2026-12-31T23:53:43Z",
+      "revision": 1
+    },
+    {
+      "file": "page-8a5c476e.html",
+      "title": "A retired surveyor 8a5c476e",
+      "token": "tok-7ac42ea25c1e",
+      "created": "2026-12-31T23:53:43Z",
+      "updated": "2026-12-31T23:53:43Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2026-12-31T23:53:43Z",
+      "homepage_token": "tok-4aab51533261",
+      "created": [
+        {
+          "file": "page-2a40bf4a.html",
+          "title": "A retired surveyor 2a40bf4a",
+          "token": "tok-9f6eee77a6e8"
+        },
+        {
+          "file": "page-8a5c476e.html",
+          "title": "A retired surveyor 8a5c476e",
+          "token": "tok-7ac42ea25c1e"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-471c1ed9.html",
+          "title": "The harbor office 471c1ed9",
+          "old_token": "tok-93d3777abde4",
+          "token": "tok-79154c6e9b34"
+        },
+        {
+          "file": "page-e1bb506e.html",
+          "title": "A retired surveyor e1bb506e",
+          "old_token": "tok-5dd05049dfed",
+          "token": "tok-9e8d1f9fbde6"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-40c6c861.html",
+          "title": "The repair crew 40c6c861",
+          "last_token": "tok-0d45507493a0"
+        }
+      ]
+    },
     {
       "time": "2026-12-31T18:57:03Z",
       "homepage_token": "tok-c83e4ecc764a",
