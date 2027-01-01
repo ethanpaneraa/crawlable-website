@@ -11,10 +11,10 @@
     {
       "file": "page-471c1ed9.html",
       "title": "The harbor office 471c1ed9",
-      "token": "tok-34b1513f659c",
+      "token": "tok-99ee5d0fad56",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-01T15:26:46Z",
-      "revision": 4
+      "updated": "2027-01-01T22:02:17Z",
+      "revision": 5
     },
     {
       "file": "page-4c41a3e9.html",
@@ -35,10 +35,10 @@
     {
       "file": "page-73d56c0a.html",
       "title": "A stray penguin 73d56c0a",
-      "token": "tok-c31e684097ed",
+      "token": "tok-f29bef4ca109",
       "created": "2027-01-01T15:26:46Z",
-      "updated": "2027-01-01T15:26:46Z",
-      "revision": 1
+      "updated": "2027-01-01T22:02:17Z",
+      "revision": 2
     },
     {
       "file": "page-54701438.html",
@@ -59,21 +59,59 @@
     {
       "file": "page-a52188da.html",
       "title": "The night shift a52188da",
-      "token": "tok-ac0509609d36",
+      "token": "tok-ed0152d65256",
       "created": "2027-01-01T20:31:44Z",
-      "updated": "2027-01-01T21:17:01Z",
-      "revision": 2
+      "updated": "2027-01-01T22:02:17Z",
+      "revision": 3
     },
     {
-      "file": "page-02233ffc.html",
-      "title": "The weather station 02233ffc",
-      "token": "tok-aedfca119fd6",
-      "created": "2027-01-01T21:17:01Z",
-      "updated": "2027-01-01T21:17:01Z",
+      "file": "page-d4803270.html",
+      "title": "The weather station d4803270",
+      "token": "tok-1aa845da594f",
+      "created": "2027-01-01T22:02:17Z",
+      "updated": "2027-01-01T22:02:17Z",
       "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-01T22:02:17Z",
+      "homepage_token": "tok-14cbf6345a69",
+      "created": [
+        {
+          "file": "page-d4803270.html",
+          "title": "The weather station d4803270",
+          "token": "tok-1aa845da594f"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-471c1ed9.html",
+          "title": "The harbor office 471c1ed9",
+          "old_token": "tok-34b1513f659c",
+          "token": "tok-99ee5d0fad56"
+        },
+        {
+          "file": "page-a52188da.html",
+          "title": "The night shift a52188da",
+          "old_token": "tok-ac0509609d36",
+          "token": "tok-ed0152d65256"
+        },
+        {
+          "file": "page-73d56c0a.html",
+          "title": "A stray penguin 73d56c0a",
+          "old_token": "tok-c31e684097ed",
+          "token": "tok-f29bef4ca109"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-02233ffc.html",
+          "title": "The weather station 02233ffc",
+          "last_token": "tok-aedfca119fd6"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T21:17:01Z",
       "homepage_token": "tok-46264c8485e2",
