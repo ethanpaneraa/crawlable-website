@@ -2,22 +2,26 @@ name: Update and deploy site
 
 on:
   schedule:
-    # Check every 15 minutes, but only change the site when the last change is at
-    # least 40 minutes old, which gives a change about every 45 minutes. GitHub can
-    # drop scheduled runs, and this way a dropped one only costs 15 minutes.
+    # Backup only: GitHub drops most of these. The "next" job below keeps the
+    # 45-minute cycle going; a scheduled run restarts it if it ever stops.
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
+    inputs:
+      auto:
+        description: "Set by the workflow itself. Leave unticked to update now."
+        type: boolean
+        default: false
   # Manual pushes are deployed as they are, without random changes.
   push:
     branches: [main]
 
-concurrency:
-  group: update-site
-  cancel-in-progress: false
-
 jobs:
   update:
     runs-on: ubuntu-latest
+    # Set per job, so a run that is waiting in "next" doesn't block other runs.
+    concurrency:
+      group: update-site
+      cancel-in-progress: false
     timeout-minutes: 10
     permissions:
       contents: write
@@ -31,9 +35,13 @@ jobs:
 
       - name: Check whether a change is due
         id: check
+        env:
+          AUTO: ${{ inputs.auto }}
+        # Automatic runs do nothing if the site changed in the last 40 minutes. They
+        # also don't start a next run, so there is never more than one active cycle.
         run: |
           due=true
-          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] || [ "$AUTO" = "true" ]; then
             last=$(jq -r '.runs[0].time' generated/manifest.json)
             age=$(( ($(date +%s) - $(date -d "$last" +%s)) / 60 ))
             echo "Last change was $age minutes ago"
@@ -67,6 +75,9 @@ jobs:
     if: needs.update.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    concurrency:
+      group: deploy-site
+      cancel-in-progress: false
     permissions:
       pages: write
       id-token: write
@@ -76,3 +87,21 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Starts the next run. The wait-45-minutes environment has a 45-minute wait timer
+  # (Settings > Environments), and no runner is used while it waits. This also runs
+  # after a failed update, so one failure doesn't stop the cycle.
+  next:
+    needs: update
+    if: ${{ !cancelled() && github.event_name != 'push' && needs.update.outputs.due != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    environment: wait-45-minutes
+    steps:
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run update-site.yml --ref main -f auto=true

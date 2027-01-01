@@ -13,7 +13,7 @@ About every 45 minutes, a GitHub Actions workflow changes the site and deploys i
 - deletes 1–2 pages
 - updates the home page and the list of all pages
 
-Each generated page has at least 5,000 words. The workflow checks every 15 minutes and only changes the site if the last change is at least 40 minutes old, so most scheduled runs do nothing. GitHub can delay or skip scheduled runs.
+Each generated page has at least 5,000 words. Each run starts the next one after a 45-minute wait, so a run normally shows as "Waiting" in the Actions tab. GitHub's own schedule is unreliable and is only a backup that restarts the cycle if it stops.
 
 ## Checking a crawl
 
@@ -37,7 +37,8 @@ Every generated page has a unique token (`tok-...`) that is replaced whenever th
 ## Running it
 
 - **Change the content locally:** `python3 scripts/mutate_site.py`, then open `index.html`. This edits the files in place but doesn't commit them.
-- **Trigger an update now:** Actions → Update and deploy site → Run workflow.
+- **Update now, or restart the cycle:** Actions → Update and deploy site → Run workflow. Leave the "auto" box unticked.
+- **Stop the cycle:** disable the workflow from the "..." menu on the same page.
 - **Before editing:** run `git pull`, because the workflow commits to `main`.
 
-Under Settings → Pages, Source must be set to **GitHub Actions**.
+Under Settings → Pages, Source must be set to **GitHub Actions**. Under Settings → Environments, `wait-45-minutes` must have a 45-minute wait timer.
