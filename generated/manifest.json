@@ -25,20 +25,12 @@
       "revision": 2
     },
     {
-      "file": "page-2a40bf4a.html",
-      "title": "A retired surveyor 2a40bf4a",
-      "token": "tok-9f6eee77a6e8",
-      "created": "2026-12-31T23:53:43Z",
-      "updated": "2026-12-31T23:53:43Z",
-      "revision": 1
-    },
-    {
       "file": "page-8a5c476e.html",
       "title": "A retired surveyor 8a5c476e",
-      "token": "tok-1fd3914f0f92",
+      "token": "tok-ad7cfaae9334",
       "created": "2026-12-31T23:53:43Z",
-      "updated": "2027-01-01T06:40:31Z",
-      "revision": 2
+      "updated": "2027-01-01T20:31:44Z",
+      "revision": 3
     },
     {
       "file": "page-d7239bee.html",
@@ -59,10 +51,10 @@
     {
       "file": "page-54701438.html",
       "title": "A retired surveyor 54701438",
-      "token": "tok-148c546b430e",
+      "token": "tok-b1714f9b6e61",
       "created": "2027-01-01T19:46:23Z",
-      "updated": "2027-01-01T19:46:23Z",
-      "revision": 1
+      "updated": "2027-01-01T20:31:44Z",
+      "revision": 2
     },
     {
       "file": "page-1ff236c4.html",
@@ -71,9 +63,49 @@
       "created": "2027-01-01T19:46:23Z",
       "updated": "2027-01-01T19:46:23Z",
       "revision": 1
+    },
+    {
+      "file": "page-a52188da.html",
+      "title": "The night shift a52188da",
+      "token": "tok-0cee058ef3ca",
+      "created": "2027-01-01T20:31:44Z",
+      "updated": "2027-01-01T20:31:44Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-01T20:31:44Z",
+      "homepage_token": "tok-3f8ba6ffc0d0",
+      "created": [
+        {
+          "file": "page-a52188da.html",
+          "title": "The night shift a52188da",
+          "token": "tok-0cee058ef3ca"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-8a5c476e.html",
+          "title": "A retired surveyor 8a5c476e",
+          "old_token": "tok-1fd3914f0f92",
+          "token": "tok-ad7cfaae9334"
+        },
+        {
+          "file": "page-54701438.html",
+          "title": "A retired surveyor 54701438",
+          "old_token": "tok-148c546b430e",
+          "token": "tok-b1714f9b6e61"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-2a40bf4a.html",
+          "title": "A retired surveyor 2a40bf4a",
+          "last_token": "tok-9f6eee77a6e8"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T19:46:23Z",
       "homepage_token": "tok-79674ec11035",
