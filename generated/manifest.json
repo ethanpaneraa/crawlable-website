@@ -1,14 +1,6 @@
 {
   "pages": [
     {
-      "file": "page-3873b693.html",
-      "title": "The night shift 3873b693",
-      "token": "tok-b0f1f9d0ca67",
-      "created": "2026-12-31T18:57:03Z",
-      "updated": "2026-12-31T18:57:03Z",
-      "revision": 1
-    },
-    {
       "file": "page-d9578f2e.html",
       "title": "The harbor office d9578f2e",
       "token": "tok-7d4f6f36831e",
@@ -19,10 +11,10 @@
     {
       "file": "page-471c1ed9.html",
       "title": "The harbor office 471c1ed9",
-      "token": "tok-a777bf56b4a3",
+      "token": "tok-34b1513f659c",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-01T06:40:31Z",
-      "revision": 3
+      "updated": "2027-01-01T15:26:46Z",
+      "revision": 4
     },
     {
       "file": "page-4c41a3e9.html",
@@ -55,9 +47,56 @@
       "created": "2027-01-01T06:40:31Z",
       "updated": "2027-01-01T06:40:31Z",
       "revision": 1
+    },
+    {
+      "file": "page-73d56c0a.html",
+      "title": "A stray penguin 73d56c0a",
+      "token": "tok-c31e684097ed",
+      "created": "2027-01-01T15:26:46Z",
+      "updated": "2027-01-01T15:26:46Z",
+      "revision": 1
+    },
+    {
+      "file": "page-e08c51b6.html",
+      "title": "The night bus e08c51b6",
+      "token": "tok-79dfe5144df4",
+      "created": "2027-01-01T15:26:46Z",
+      "updated": "2027-01-01T15:26:46Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-01T15:26:46Z",
+      "homepage_token": "tok-979f076d72cb",
+      "created": [
+        {
+          "file": "page-73d56c0a.html",
+          "title": "A stray penguin 73d56c0a",
+          "token": "tok-c31e684097ed"
+        },
+        {
+          "file": "page-e08c51b6.html",
+          "title": "The night bus e08c51b6",
+          "token": "tok-79dfe5144df4"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-471c1ed9.html",
+          "title": "The harbor office 471c1ed9",
+          "old_token": "tok-a777bf56b4a3",
+          "token": "tok-34b1513f659c"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-3873b693.html",
+          "title": "The night shift 3873b693",
+          "last_token": "tok-b0f1f9d0ca67"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T06:40:31Z",
       "homepage_token": "tok-3a8cbe8feed0",
