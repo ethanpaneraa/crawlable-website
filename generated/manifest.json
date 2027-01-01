@@ -19,10 +19,10 @@
     {
       "file": "page-4c41a3e9.html",
       "title": "The town library 4c41a3e9",
-      "token": "tok-43276254dae4",
+      "token": "tok-cb210d596f13",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2026-12-31T18:57:03Z",
-      "revision": 1
+      "updated": "2027-01-01T19:46:23Z",
+      "revision": 2
     },
     {
       "file": "page-2a40bf4a.html",
@@ -57,15 +57,54 @@
       "revision": 1
     },
     {
-      "file": "page-e08c51b6.html",
-      "title": "The night bus e08c51b6",
-      "token": "tok-79dfe5144df4",
-      "created": "2027-01-01T15:26:46Z",
-      "updated": "2027-01-01T15:26:46Z",
+      "file": "page-54701438.html",
+      "title": "A retired surveyor 54701438",
+      "token": "tok-148c546b430e",
+      "created": "2027-01-01T19:46:23Z",
+      "updated": "2027-01-01T19:46:23Z",
+      "revision": 1
+    },
+    {
+      "file": "page-1ff236c4.html",
+      "title": "The repair crew 1ff236c4",
+      "token": "tok-e9347e7dfec9",
+      "created": "2027-01-01T19:46:23Z",
+      "updated": "2027-01-01T19:46:23Z",
       "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-01T19:46:23Z",
+      "homepage_token": "tok-79674ec11035",
+      "created": [
+        {
+          "file": "page-54701438.html",
+          "title": "A retired surveyor 54701438",
+          "token": "tok-148c546b430e"
+        },
+        {
+          "file": "page-1ff236c4.html",
+          "title": "The repair crew 1ff236c4",
+          "token": "tok-e9347e7dfec9"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-4c41a3e9.html",
+          "title": "The town library 4c41a3e9",
+          "old_token": "tok-43276254dae4",
+          "token": "tok-cb210d596f13"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-e08c51b6.html",
+          "title": "The night bus e08c51b6",
+          "last_token": "tok-79dfe5144df4"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T15:26:46Z",
       "homepage_token": "tok-979f076d72cb",
