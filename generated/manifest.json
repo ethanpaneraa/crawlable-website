@@ -11,18 +11,18 @@
     {
       "file": "page-471c1ed9.html",
       "title": "The harbor office 471c1ed9",
-      "token": "tok-99ee5d0fad56",
+      "token": "tok-68b1259ea364",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-01T22:02:17Z",
-      "revision": 5
+      "updated": "2027-01-01T22:47:32Z",
+      "revision": 6
     },
     {
       "file": "page-4c41a3e9.html",
       "title": "The town library 4c41a3e9",
-      "token": "tok-9b17539d2b49",
+      "token": "tok-c792ccd35333",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-01T21:17:01Z",
-      "revision": 3
+      "updated": "2027-01-01T22:47:32Z",
+      "revision": 4
     },
     {
       "file": "page-d7239bee.html",
@@ -49,14 +49,6 @@
       "revision": 2
     },
     {
-      "file": "page-1ff236c4.html",
-      "title": "The repair crew 1ff236c4",
-      "token": "tok-b406a4607388",
-      "created": "2027-01-01T19:46:23Z",
-      "updated": "2027-01-01T21:17:01Z",
-      "revision": 2
-    },
-    {
       "file": "page-a52188da.html",
       "title": "The night shift a52188da",
       "token": "tok-ed0152d65256",
@@ -71,9 +63,62 @@
       "created": "2027-01-01T22:02:17Z",
       "updated": "2027-01-01T22:02:17Z",
       "revision": 1
+    },
+    {
+      "file": "page-f77e616a.html",
+      "title": "The museum archive f77e616a",
+      "token": "tok-d2e9d568ded8",
+      "created": "2027-01-01T22:47:32Z",
+      "updated": "2027-01-01T22:47:32Z",
+      "revision": 1
+    },
+    {
+      "file": "page-a40ae050.html",
+      "title": "The repair crew a40ae050",
+      "token": "tok-5d9073df8b10",
+      "created": "2027-01-01T22:47:32Z",
+      "updated": "2027-01-01T22:47:32Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-01T22:47:32Z",
+      "homepage_token": "tok-2c402257c03c",
+      "created": [
+        {
+          "file": "page-f77e616a.html",
+          "title": "The museum archive f77e616a",
+          "token": "tok-d2e9d568ded8"
+        },
+        {
+          "file": "page-a40ae050.html",
+          "title": "The repair crew a40ae050",
+          "token": "tok-5d9073df8b10"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-4c41a3e9.html",
+          "title": "The town library 4c41a3e9",
+          "old_token": "tok-9b17539d2b49",
+          "token": "tok-c792ccd35333"
+        },
+        {
+          "file": "page-471c1ed9.html",
+          "title": "The harbor office 471c1ed9",
+          "old_token": "tok-99ee5d0fad56",
+          "token": "tok-68b1259ea364"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-1ff236c4.html",
+          "title": "The repair crew 1ff236c4",
+          "last_token": "tok-b406a4607388"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T22:02:17Z",
       "homepage_token": "tok-14cbf6345a69",
