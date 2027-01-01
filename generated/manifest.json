@@ -19,17 +19,9 @@
     {
       "file": "page-4c41a3e9.html",
       "title": "The town library 4c41a3e9",
-      "token": "tok-cb210d596f13",
+      "token": "tok-9b17539d2b49",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-01T19:46:23Z",
-      "revision": 2
-    },
-    {
-      "file": "page-8a5c476e.html",
-      "title": "A retired surveyor 8a5c476e",
-      "token": "tok-ad7cfaae9334",
-      "created": "2026-12-31T23:53:43Z",
-      "updated": "2027-01-01T20:31:44Z",
+      "updated": "2027-01-01T21:17:01Z",
       "revision": 3
     },
     {
@@ -59,21 +51,67 @@
     {
       "file": "page-1ff236c4.html",
       "title": "The repair crew 1ff236c4",
-      "token": "tok-e9347e7dfec9",
+      "token": "tok-b406a4607388",
       "created": "2027-01-01T19:46:23Z",
-      "updated": "2027-01-01T19:46:23Z",
-      "revision": 1
+      "updated": "2027-01-01T21:17:01Z",
+      "revision": 2
     },
     {
       "file": "page-a52188da.html",
       "title": "The night shift a52188da",
-      "token": "tok-0cee058ef3ca",
+      "token": "tok-ac0509609d36",
       "created": "2027-01-01T20:31:44Z",
-      "updated": "2027-01-01T20:31:44Z",
+      "updated": "2027-01-01T21:17:01Z",
+      "revision": 2
+    },
+    {
+      "file": "page-02233ffc.html",
+      "title": "The weather station 02233ffc",
+      "token": "tok-aedfca119fd6",
+      "created": "2027-01-01T21:17:01Z",
+      "updated": "2027-01-01T21:17:01Z",
       "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-01T21:17:01Z",
+      "homepage_token": "tok-46264c8485e2",
+      "created": [
+        {
+          "file": "page-02233ffc.html",
+          "title": "The weather station 02233ffc",
+          "token": "tok-aedfca119fd6"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-4c41a3e9.html",
+          "title": "The town library 4c41a3e9",
+          "old_token": "tok-cb210d596f13",
+          "token": "tok-9b17539d2b49"
+        },
+        {
+          "file": "page-1ff236c4.html",
+          "title": "The repair crew 1ff236c4",
+          "old_token": "tok-e9347e7dfec9",
+          "token": "tok-b406a4607388"
+        },
+        {
+          "file": "page-a52188da.html",
+          "title": "The night shift a52188da",
+          "old_token": "tok-0cee058ef3ca",
+          "token": "tok-ac0509609d36"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-8a5c476e.html",
+          "title": "A retired surveyor 8a5c476e",
+          "last_token": "tok-ad7cfaae9334"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T20:31:44Z",
       "homepage_token": "tok-3f8ba6ffc0d0",
