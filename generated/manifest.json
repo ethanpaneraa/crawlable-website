@@ -3,10 +3,10 @@
     {
       "file": "page-d9578f2e.html",
       "title": "The harbor office d9578f2e",
-      "token": "tok-7d4f6f36831e",
+      "token": "tok-765ecbfbad36",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-01T06:40:31Z",
-      "revision": 2
+      "updated": "2027-01-01T23:32:48Z",
+      "revision": 3
     },
     {
       "file": "page-471c1ed9.html",
@@ -35,10 +35,10 @@
     {
       "file": "page-73d56c0a.html",
       "title": "A stray penguin 73d56c0a",
-      "token": "tok-f29bef4ca109",
+      "token": "tok-9a2e34996cef",
       "created": "2027-01-01T15:26:46Z",
-      "updated": "2027-01-01T22:02:17Z",
-      "revision": 2
+      "updated": "2027-01-01T23:32:48Z",
+      "revision": 3
     },
     {
       "file": "page-54701438.html",
@@ -65,23 +65,55 @@
       "revision": 1
     },
     {
-      "file": "page-f77e616a.html",
-      "title": "The museum archive f77e616a",
-      "token": "tok-d2e9d568ded8",
-      "created": "2027-01-01T22:47:32Z",
-      "updated": "2027-01-01T22:47:32Z",
-      "revision": 1
-    },
-    {
       "file": "page-a40ae050.html",
       "title": "The repair crew a40ae050",
       "token": "tok-5d9073df8b10",
       "created": "2027-01-01T22:47:32Z",
       "updated": "2027-01-01T22:47:32Z",
       "revision": 1
+    },
+    {
+      "file": "page-78bbaf52.html",
+      "title": "The harbor office 78bbaf52",
+      "token": "tok-2657f569e315",
+      "created": "2027-01-01T23:32:48Z",
+      "updated": "2027-01-01T23:32:48Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-01T23:32:48Z",
+      "homepage_token": "tok-265446c47a4b",
+      "created": [
+        {
+          "file": "page-78bbaf52.html",
+          "title": "The harbor office 78bbaf52",
+          "token": "tok-2657f569e315"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-d9578f2e.html",
+          "title": "The harbor office d9578f2e",
+          "old_token": "tok-7d4f6f36831e",
+          "token": "tok-765ecbfbad36"
+        },
+        {
+          "file": "page-73d56c0a.html",
+          "title": "A stray penguin 73d56c0a",
+          "old_token": "tok-f29bef4ca109",
+          "token": "tok-9a2e34996cef"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-f77e616a.html",
+          "title": "The museum archive f77e616a",
+          "last_token": "tok-d2e9d568ded8"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T22:47:32Z",
       "homepage_token": "tok-2c402257c03c",
