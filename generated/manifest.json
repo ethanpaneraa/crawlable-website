@@ -9,20 +9,12 @@
       "revision": 7
     },
     {
-      "file": "page-83240ebe.html",
-      "title": "The museum archive 83240ebe",
-      "token": "tok-88551f7f1e0b",
-      "created": "2027-01-02T01:03:20Z",
-      "updated": "2027-01-02T06:20:48Z",
-      "revision": 5
-    },
-    {
       "file": "page-26a1547e.html",
       "title": "A retired surveyor 26a1547e",
-      "token": "tok-ed275fd206b2",
+      "token": "tok-44d31c0f9bc7",
       "created": "2027-01-02T03:19:23Z",
-      "updated": "2027-01-02T12:23:34Z",
-      "revision": 4
+      "updated": "2027-01-02T14:39:42Z",
+      "revision": 5
     },
     {
       "file": "page-d75fdb3c.html",
@@ -99,21 +91,71 @@
     {
       "file": "page-b3571458.html",
       "title": "The repair crew b3571458",
-      "token": "tok-b8d088cbfb8f",
+      "token": "tok-28548023af73",
       "created": "2027-01-02T13:54:05Z",
-      "updated": "2027-01-02T13:54:05Z",
+      "updated": "2027-01-02T14:39:42Z",
+      "revision": 2
+    },
+    {
+      "file": "page-dc786c63.html",
+      "title": "The night shift dc786c63",
+      "token": "tok-808dbaf60af5",
+      "created": "2027-01-02T14:39:42Z",
+      "updated": "2027-01-02T14:39:42Z",
       "revision": 1
     },
     {
-      "file": "page-3f9ae6e2.html",
-      "title": "The town library 3f9ae6e2",
-      "token": "tok-0e6160dd547e",
-      "created": "2027-01-02T13:54:05Z",
-      "updated": "2027-01-02T13:54:05Z",
+      "file": "page-cabdcb62.html",
+      "title": "The town library cabdcb62",
+      "token": "tok-53360de456e0",
+      "created": "2027-01-02T14:39:42Z",
+      "updated": "2027-01-02T14:39:42Z",
       "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T14:39:42Z",
+      "homepage_token": "tok-fe84db279be0",
+      "created": [
+        {
+          "file": "page-dc786c63.html",
+          "title": "The night shift dc786c63",
+          "token": "tok-808dbaf60af5"
+        },
+        {
+          "file": "page-cabdcb62.html",
+          "title": "The town library cabdcb62",
+          "token": "tok-53360de456e0"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-26a1547e.html",
+          "title": "A retired surveyor 26a1547e",
+          "old_token": "tok-ed275fd206b2",
+          "token": "tok-44d31c0f9bc7"
+        },
+        {
+          "file": "page-b3571458.html",
+          "title": "The repair crew b3571458",
+          "old_token": "tok-b8d088cbfb8f",
+          "token": "tok-28548023af73"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-83240ebe.html",
+          "title": "The museum archive 83240ebe",
+          "last_token": "tok-88551f7f1e0b"
+        },
+        {
+          "file": "page-3f9ae6e2.html",
+          "title": "The town library 3f9ae6e2",
+          "last_token": "tok-0e6160dd547e"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T13:54:05Z",
       "homepage_token": "tok-c41a565bc98c",
