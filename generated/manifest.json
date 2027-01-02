@@ -11,10 +11,10 @@
     {
       "file": "page-471c1ed9.html",
       "title": "The harbor office 471c1ed9",
-      "token": "tok-68b1259ea364",
+      "token": "tok-cc5a8e4e85f0",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-01T22:47:32Z",
-      "revision": 6
+      "updated": "2027-01-02T02:33:51Z",
+      "revision": 7
     },
     {
       "file": "page-4c41a3e9.html",
@@ -35,10 +35,10 @@
     {
       "file": "page-a52188da.html",
       "title": "The night shift a52188da",
-      "token": "tok-ed0152d65256",
+      "token": "tok-ed3a54ef7911",
       "created": "2027-01-01T20:31:44Z",
-      "updated": "2027-01-01T22:02:17Z",
-      "revision": 3
+      "updated": "2027-01-02T02:33:51Z",
+      "revision": 4
     },
     {
       "file": "page-d4803270.html",
@@ -57,20 +57,12 @@
       "revision": 1
     },
     {
-      "file": "page-53e7db3a.html",
-      "title": "The night bus 53e7db3a",
-      "token": "tok-64978cbe7c36",
-      "created": "2027-01-02T00:18:04Z",
-      "updated": "2027-01-02T01:03:20Z",
-      "revision": 2
-    },
-    {
       "file": "page-83240ebe.html",
       "title": "The museum archive 83240ebe",
-      "token": "tok-b8e83a3411bd",
+      "token": "tok-487945d485d5",
       "created": "2027-01-02T01:03:20Z",
-      "updated": "2027-01-02T01:48:36Z",
-      "revision": 2
+      "updated": "2027-01-02T02:33:51Z",
+      "revision": 3
     },
     {
       "file": "page-4e9ad347.html",
@@ -79,9 +71,68 @@
       "created": "2027-01-02T01:48:36Z",
       "updated": "2027-01-02T01:48:36Z",
       "revision": 1
+    },
+    {
+      "file": "page-ac626985.html",
+      "title": "The corner bakery ac626985",
+      "token": "tok-5b2c44cbc891",
+      "created": "2027-01-02T02:33:51Z",
+      "updated": "2027-01-02T02:33:51Z",
+      "revision": 1
+    },
+    {
+      "file": "page-ef3887fc.html",
+      "title": "The weather station ef3887fc",
+      "token": "tok-e9c0ca61ee14",
+      "created": "2027-01-02T02:33:51Z",
+      "updated": "2027-01-02T02:33:51Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T02:33:51Z",
+      "homepage_token": "tok-61c9fecb06c1",
+      "created": [
+        {
+          "file": "page-ac626985.html",
+          "title": "The corner bakery ac626985",
+          "token": "tok-5b2c44cbc891"
+        },
+        {
+          "file": "page-ef3887fc.html",
+          "title": "The weather station ef3887fc",
+          "token": "tok-e9c0ca61ee14"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-471c1ed9.html",
+          "title": "The harbor office 471c1ed9",
+          "old_token": "tok-68b1259ea364",
+          "token": "tok-cc5a8e4e85f0"
+        },
+        {
+          "file": "page-83240ebe.html",
+          "title": "The museum archive 83240ebe",
+          "old_token": "tok-b8e83a3411bd",
+          "token": "tok-487945d485d5"
+        },
+        {
+          "file": "page-a52188da.html",
+          "title": "The night shift a52188da",
+          "old_token": "tok-ed0152d65256",
+          "token": "tok-ed3a54ef7911"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-53e7db3a.html",
+          "title": "The night bus 53e7db3a",
+          "last_token": "tok-64978cbe7c36"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T01:48:36Z",
       "homepage_token": "tok-96b1c84f615c",
