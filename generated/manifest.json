@@ -35,18 +35,10 @@
     {
       "file": "page-73d56c0a.html",
       "title": "A stray penguin 73d56c0a",
-      "token": "tok-9a2e34996cef",
+      "token": "tok-204008935c62",
       "created": "2027-01-01T15:26:46Z",
-      "updated": "2027-01-01T23:32:48Z",
-      "revision": 3
-    },
-    {
-      "file": "page-54701438.html",
-      "title": "A retired surveyor 54701438",
-      "token": "tok-b1714f9b6e61",
-      "created": "2027-01-01T19:46:23Z",
-      "updated": "2027-01-01T20:31:44Z",
-      "revision": 2
+      "updated": "2027-01-02T01:03:20Z",
+      "revision": 4
     },
     {
       "file": "page-a52188da.html",
@@ -59,10 +51,10 @@
     {
       "file": "page-d4803270.html",
       "title": "The weather station d4803270",
-      "token": "tok-aa7b1290d27a",
+      "token": "tok-cc59d8ddee9e",
       "created": "2027-01-01T22:02:17Z",
-      "updated": "2027-01-02T00:18:04Z",
-      "revision": 2
+      "updated": "2027-01-02T01:03:20Z",
+      "revision": 3
     },
     {
       "file": "page-78bbaf52.html",
@@ -75,13 +67,59 @@
     {
       "file": "page-53e7db3a.html",
       "title": "The night bus 53e7db3a",
-      "token": "tok-f190d594b861",
+      "token": "tok-64978cbe7c36",
       "created": "2027-01-02T00:18:04Z",
-      "updated": "2027-01-02T00:18:04Z",
+      "updated": "2027-01-02T01:03:20Z",
+      "revision": 2
+    },
+    {
+      "file": "page-83240ebe.html",
+      "title": "The museum archive 83240ebe",
+      "token": "tok-19b782c0af93",
+      "created": "2027-01-02T01:03:20Z",
+      "updated": "2027-01-02T01:03:20Z",
       "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T01:03:20Z",
+      "homepage_token": "tok-084e3dd8f70d",
+      "created": [
+        {
+          "file": "page-83240ebe.html",
+          "title": "The museum archive 83240ebe",
+          "token": "tok-19b782c0af93"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-d4803270.html",
+          "title": "The weather station d4803270",
+          "old_token": "tok-aa7b1290d27a",
+          "token": "tok-cc59d8ddee9e"
+        },
+        {
+          "file": "page-73d56c0a.html",
+          "title": "A stray penguin 73d56c0a",
+          "old_token": "tok-9a2e34996cef",
+          "token": "tok-204008935c62"
+        },
+        {
+          "file": "page-53e7db3a.html",
+          "title": "The night bus 53e7db3a",
+          "old_token": "tok-f190d594b861",
+          "token": "tok-64978cbe7c36"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-54701438.html",
+          "title": "A retired surveyor 54701438",
+          "last_token": "tok-b1714f9b6e61"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T00:18:04Z",
       "homepage_token": "tok-b79935b467f1",
