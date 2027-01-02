@@ -43,10 +43,10 @@
     {
       "file": "page-5956778e.html",
       "title": "A stray penguin 5956778e",
-      "token": "tok-f784cc912241",
+      "token": "tok-d85f3dc7dc8d",
       "created": "2027-01-02T04:49:57Z",
-      "updated": "2027-01-02T04:49:57Z",
-      "revision": 1
+      "updated": "2027-01-02T13:08:50Z",
+      "revision": 2
     },
     {
       "file": "page-4a7873e5.html",
@@ -55,14 +55,6 @@
       "created": "2027-01-02T07:51:37Z",
       "updated": "2027-01-02T07:51:37Z",
       "revision": 1
-    },
-    {
-      "file": "page-cf018b7b.html",
-      "title": "The repair crew cf018b7b",
-      "token": "tok-97eb8fa9080e",
-      "created": "2027-01-02T08:36:54Z",
-      "updated": "2027-01-02T10:53:00Z",
-      "revision": 2
     },
     {
       "file": "page-10f87daa.html",
@@ -91,10 +83,10 @@
     {
       "file": "page-c592d2a0.html",
       "title": "The corner bakery c592d2a0",
-      "token": "tok-42bbea78fb9b",
+      "token": "tok-49469e3e4fd1",
       "created": "2027-01-02T11:38:17Z",
-      "updated": "2027-01-02T12:23:34Z",
-      "revision": 2
+      "updated": "2027-01-02T13:08:50Z",
+      "revision": 3
     },
     {
       "file": "page-095046c8.html",
@@ -103,9 +95,62 @@
       "created": "2027-01-02T12:23:34Z",
       "updated": "2027-01-02T12:23:34Z",
       "revision": 1
+    },
+    {
+      "file": "page-6ae69bfd.html",
+      "title": "The corner bakery 6ae69bfd",
+      "token": "tok-d4d3e4816c64",
+      "created": "2027-01-02T13:08:50Z",
+      "updated": "2027-01-02T13:08:50Z",
+      "revision": 1
+    },
+    {
+      "file": "page-6ab29eab.html",
+      "title": "A retired surveyor 6ab29eab",
+      "token": "tok-081f08f344ef",
+      "created": "2027-01-02T13:08:50Z",
+      "updated": "2027-01-02T13:08:50Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T13:08:50Z",
+      "homepage_token": "tok-c9e893a469a1",
+      "created": [
+        {
+          "file": "page-6ae69bfd.html",
+          "title": "The corner bakery 6ae69bfd",
+          "token": "tok-d4d3e4816c64"
+        },
+        {
+          "file": "page-6ab29eab.html",
+          "title": "A retired surveyor 6ab29eab",
+          "token": "tok-081f08f344ef"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-c592d2a0.html",
+          "title": "The corner bakery c592d2a0",
+          "old_token": "tok-42bbea78fb9b",
+          "token": "tok-49469e3e4fd1"
+        },
+        {
+          "file": "page-5956778e.html",
+          "title": "A stray penguin 5956778e",
+          "old_token": "tok-f784cc912241",
+          "token": "tok-d85f3dc7dc8d"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-cf018b7b.html",
+          "title": "The repair crew cf018b7b",
+          "last_token": "tok-97eb8fa9080e"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T12:23:34Z",
       "homepage_token": "tok-ead1bcf5cdec",
