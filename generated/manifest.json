@@ -1,14 +1,6 @@
 {
   "pages": [
     {
-      "file": "page-d9578f2e.html",
-      "title": "The harbor office d9578f2e",
-      "token": "tok-765ecbfbad36",
-      "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-01T23:32:48Z",
-      "revision": 3
-    },
-    {
       "file": "page-4c41a3e9.html",
       "title": "The town library 4c41a3e9",
       "token": "tok-e9b92c3ca766",
@@ -91,10 +83,10 @@
     {
       "file": "page-9b6cd0d5.html",
       "title": "The night shift 9b6cd0d5",
-      "token": "tok-0f2205cf258c",
+      "token": "tok-8bbb8b8d9759",
       "created": "2027-01-02T05:35:16Z",
-      "updated": "2027-01-02T05:35:16Z",
-      "revision": 1
+      "updated": "2027-01-02T07:06:07Z",
+      "revision": 2
     },
     {
       "file": "page-48bd872a.html",
@@ -103,9 +95,56 @@
       "created": "2027-01-02T06:20:48Z",
       "updated": "2027-01-02T06:20:48Z",
       "revision": 1
+    },
+    {
+      "file": "page-7e0a5bbf.html",
+      "title": "The harbor office 7e0a5bbf",
+      "token": "tok-656a0e45e4ab",
+      "created": "2027-01-02T07:06:07Z",
+      "updated": "2027-01-02T07:06:07Z",
+      "revision": 1
+    },
+    {
+      "file": "page-d594f7dc.html",
+      "title": "The museum archive d594f7dc",
+      "token": "tok-5c20d82d41d7",
+      "created": "2027-01-02T07:06:07Z",
+      "updated": "2027-01-02T07:06:07Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T07:06:07Z",
+      "homepage_token": "tok-76c64ca0a9eb",
+      "created": [
+        {
+          "file": "page-7e0a5bbf.html",
+          "title": "The harbor office 7e0a5bbf",
+          "token": "tok-656a0e45e4ab"
+        },
+        {
+          "file": "page-d594f7dc.html",
+          "title": "The museum archive d594f7dc",
+          "token": "tok-5c20d82d41d7"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-9b6cd0d5.html",
+          "title": "The night shift 9b6cd0d5",
+          "old_token": "tok-0f2205cf258c",
+          "token": "tok-8bbb8b8d9759"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-d9578f2e.html",
+          "title": "The harbor office d9578f2e",
+          "last_token": "tok-765ecbfbad36"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T06:20:48Z",
       "homepage_token": "tok-b9c274233edc",
