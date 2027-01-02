@@ -9,14 +9,6 @@
       "revision": 7
     },
     {
-      "file": "page-a52188da.html",
-      "title": "The night shift a52188da",
-      "token": "tok-dd2d85d3a9e3",
-      "created": "2027-01-01T20:31:44Z",
-      "updated": "2027-01-02T08:36:54Z",
-      "revision": 7
-    },
-    {
       "file": "page-83240ebe.html",
       "title": "The museum archive 83240ebe",
       "token": "tok-88551f7f1e0b",
@@ -59,10 +51,10 @@
     {
       "file": "page-01968637.html",
       "title": "The harbor office 01968637",
-      "token": "tok-45931bef10c1",
+      "token": "tok-090b980bc089",
       "created": "2027-01-02T04:04:41Z",
-      "updated": "2027-01-02T04:04:41Z",
-      "revision": 1
+      "updated": "2027-01-02T09:22:13Z",
+      "revision": 2
     },
     {
       "file": "page-5956778e.html",
@@ -75,10 +67,10 @@
     {
       "file": "page-48bd872a.html",
       "title": "The repair crew 48bd872a",
-      "token": "tok-a22a96cd36d6",
+      "token": "tok-d5303aafb178",
       "created": "2027-01-02T06:20:48Z",
-      "updated": "2027-01-02T06:20:48Z",
-      "revision": 1
+      "updated": "2027-01-02T09:22:13Z",
+      "revision": 2
     },
     {
       "file": "page-7e0a5bbf.html",
@@ -103,9 +95,49 @@
       "created": "2027-01-02T08:36:54Z",
       "updated": "2027-01-02T08:36:54Z",
       "revision": 1
+    },
+    {
+      "file": "page-10f87daa.html",
+      "title": "The harbor office 10f87daa",
+      "token": "tok-3e0b94f29cce",
+      "created": "2027-01-02T09:22:13Z",
+      "updated": "2027-01-02T09:22:13Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T09:22:13Z",
+      "homepage_token": "tok-88305259fcb8",
+      "created": [
+        {
+          "file": "page-10f87daa.html",
+          "title": "The harbor office 10f87daa",
+          "token": "tok-3e0b94f29cce"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-48bd872a.html",
+          "title": "The repair crew 48bd872a",
+          "old_token": "tok-a22a96cd36d6",
+          "token": "tok-d5303aafb178"
+        },
+        {
+          "file": "page-01968637.html",
+          "title": "The harbor office 01968637",
+          "old_token": "tok-45931bef10c1",
+          "token": "tok-090b980bc089"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-a52188da.html",
+          "title": "The night shift a52188da",
+          "last_token": "tok-dd2d85d3a9e3"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T08:36:54Z",
       "homepage_token": "tok-b88bbc86cc4f",
