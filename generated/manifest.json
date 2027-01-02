@@ -73,14 +73,6 @@
       "revision": 2
     },
     {
-      "file": "page-7e0a5bbf.html",
-      "title": "The harbor office 7e0a5bbf",
-      "token": "tok-cd5355af5d94",
-      "created": "2027-01-02T07:06:07Z",
-      "updated": "2027-01-02T07:51:37Z",
-      "revision": 2
-    },
-    {
       "file": "page-4a7873e5.html",
       "title": "A retired surveyor 4a7873e5",
       "token": "tok-39f7cfe39306",
@@ -99,13 +91,47 @@
     {
       "file": "page-10f87daa.html",
       "title": "The harbor office 10f87daa",
-      "token": "tok-3e0b94f29cce",
+      "token": "tok-925c50548513",
       "created": "2027-01-02T09:22:13Z",
-      "updated": "2027-01-02T09:22:13Z",
+      "updated": "2027-01-02T10:07:45Z",
+      "revision": 2
+    },
+    {
+      "file": "page-964c3e06.html",
+      "title": "The town library 964c3e06",
+      "token": "tok-ed6f21136fbb",
+      "created": "2027-01-02T10:07:45Z",
+      "updated": "2027-01-02T10:07:45Z",
       "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T10:07:45Z",
+      "homepage_token": "tok-6fc0c1bd4d63",
+      "created": [
+        {
+          "file": "page-964c3e06.html",
+          "title": "The town library 964c3e06",
+          "token": "tok-ed6f21136fbb"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-10f87daa.html",
+          "title": "The harbor office 10f87daa",
+          "old_token": "tok-3e0b94f29cce",
+          "token": "tok-925c50548513"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-7e0a5bbf.html",
+          "title": "The harbor office 7e0a5bbf",
+          "last_token": "tok-cd5355af5d94"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T09:22:13Z",
       "homepage_token": "tok-88305259fcb8",
