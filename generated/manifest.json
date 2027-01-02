@@ -49,14 +49,6 @@
       "revision": 1
     },
     {
-      "file": "page-c592d2a0.html",
-      "title": "The corner bakery c592d2a0",
-      "token": "tok-49469e3e4fd1",
-      "created": "2027-01-02T11:38:17Z",
-      "updated": "2027-01-02T13:08:50Z",
-      "revision": 3
-    },
-    {
       "file": "page-095046c8.html",
       "title": "The repair crew 095046c8",
       "token": "tok-cf4ef566f3c2",
@@ -97,23 +89,54 @@
       "revision": 1
     },
     {
-      "file": "page-6dd1617a.html",
-      "title": "A retired surveyor 6dd1617a",
-      "token": "tok-0b60739e0492",
-      "created": "2027-01-02T16:10:15Z",
-      "updated": "2027-01-02T16:10:15Z",
-      "revision": 1
-    },
-    {
       "file": "page-aa07fb52.html",
       "title": "The weather station aa07fb52",
-      "token": "tok-bf2061a555b9",
+      "token": "tok-78201bff5fad",
       "created": "2027-01-02T16:10:15Z",
-      "updated": "2027-01-02T16:10:15Z",
+      "updated": "2027-01-02T16:55:33Z",
+      "revision": 2
+    },
+    {
+      "file": "page-754db18c.html",
+      "title": "The town library 754db18c",
+      "token": "tok-739865d6379f",
+      "created": "2027-01-02T16:55:33Z",
+      "updated": "2027-01-02T16:55:33Z",
       "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T16:55:33Z",
+      "homepage_token": "tok-702eb01ba575",
+      "created": [
+        {
+          "file": "page-754db18c.html",
+          "title": "The town library 754db18c",
+          "token": "tok-739865d6379f"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-aa07fb52.html",
+          "title": "The weather station aa07fb52",
+          "old_token": "tok-bf2061a555b9",
+          "token": "tok-78201bff5fad"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-c592d2a0.html",
+          "title": "The corner bakery c592d2a0",
+          "last_token": "tok-49469e3e4fd1"
+        },
+        {
+          "file": "page-6dd1617a.html",
+          "title": "A retired surveyor 6dd1617a",
+          "last_token": "tok-0b60739e0492"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T16:10:15Z",
       "homepage_token": "tok-18feefae2ed2",
