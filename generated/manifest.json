@@ -27,10 +27,10 @@
     {
       "file": "page-d7239bee.html",
       "title": "A retired surveyor d7239bee",
-      "token": "tok-5aca60a0a7c3",
+      "token": "tok-60c1a4af9438",
       "created": "2027-01-01T06:40:31Z",
-      "updated": "2027-01-01T06:40:31Z",
-      "revision": 1
+      "updated": "2027-01-02T00:18:04Z",
+      "revision": 2
     },
     {
       "file": "page-73d56c0a.html",
@@ -59,18 +59,10 @@
     {
       "file": "page-d4803270.html",
       "title": "The weather station d4803270",
-      "token": "tok-1aa845da594f",
+      "token": "tok-aa7b1290d27a",
       "created": "2027-01-01T22:02:17Z",
-      "updated": "2027-01-01T22:02:17Z",
-      "revision": 1
-    },
-    {
-      "file": "page-a40ae050.html",
-      "title": "The repair crew a40ae050",
-      "token": "tok-5d9073df8b10",
-      "created": "2027-01-01T22:47:32Z",
-      "updated": "2027-01-01T22:47:32Z",
-      "revision": 1
+      "updated": "2027-01-02T00:18:04Z",
+      "revision": 2
     },
     {
       "file": "page-78bbaf52.html",
@@ -79,9 +71,49 @@
       "created": "2027-01-01T23:32:48Z",
       "updated": "2027-01-01T23:32:48Z",
       "revision": 1
+    },
+    {
+      "file": "page-53e7db3a.html",
+      "title": "The night bus 53e7db3a",
+      "token": "tok-f190d594b861",
+      "created": "2027-01-02T00:18:04Z",
+      "updated": "2027-01-02T00:18:04Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T00:18:04Z",
+      "homepage_token": "tok-b79935b467f1",
+      "created": [
+        {
+          "file": "page-53e7db3a.html",
+          "title": "The night bus 53e7db3a",
+          "token": "tok-f190d594b861"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-d4803270.html",
+          "title": "The weather station d4803270",
+          "old_token": "tok-1aa845da594f",
+          "token": "tok-aa7b1290d27a"
+        },
+        {
+          "file": "page-d7239bee.html",
+          "title": "A retired surveyor d7239bee",
+          "old_token": "tok-5aca60a0a7c3",
+          "token": "tok-60c1a4af9438"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-a40ae050.html",
+          "title": "The repair crew a40ae050",
+          "last_token": "tok-5d9073df8b10"
+        }
+      ]
+    },
     {
       "time": "2027-01-01T23:32:48Z",
       "homepage_token": "tok-265446c47a4b",
