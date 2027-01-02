@@ -35,18 +35,10 @@
     {
       "file": "page-a52188da.html",
       "title": "The night shift a52188da",
-      "token": "tok-ed3a54ef7911",
+      "token": "tok-303c94ca4cfc",
       "created": "2027-01-01T20:31:44Z",
-      "updated": "2027-01-02T02:33:51Z",
-      "revision": 4
-    },
-    {
-      "file": "page-d4803270.html",
-      "title": "The weather station d4803270",
-      "token": "tok-cc59d8ddee9e",
-      "created": "2027-01-01T22:02:17Z",
-      "updated": "2027-01-02T01:03:20Z",
-      "revision": 3
+      "updated": "2027-01-02T03:19:23Z",
+      "revision": 5
     },
     {
       "file": "page-78bbaf52.html",
@@ -59,10 +51,10 @@
     {
       "file": "page-83240ebe.html",
       "title": "The museum archive 83240ebe",
-      "token": "tok-487945d485d5",
+      "token": "tok-d006fafee38c",
       "created": "2027-01-02T01:03:20Z",
-      "updated": "2027-01-02T02:33:51Z",
-      "revision": 3
+      "updated": "2027-01-02T03:19:23Z",
+      "revision": 4
     },
     {
       "file": "page-4e9ad347.html",
@@ -87,9 +79,62 @@
       "created": "2027-01-02T02:33:51Z",
       "updated": "2027-01-02T02:33:51Z",
       "revision": 1
+    },
+    {
+      "file": "page-26a1547e.html",
+      "title": "A retired surveyor 26a1547e",
+      "token": "tok-1e4197b15af2",
+      "created": "2027-01-02T03:19:23Z",
+      "updated": "2027-01-02T03:19:23Z",
+      "revision": 1
+    },
+    {
+      "file": "page-d75fdb3c.html",
+      "title": "A retired surveyor d75fdb3c",
+      "token": "tok-0bd6d02c630e",
+      "created": "2027-01-02T03:19:23Z",
+      "updated": "2027-01-02T03:19:23Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T03:19:23Z",
+      "homepage_token": "tok-b2ad7809ab88",
+      "created": [
+        {
+          "file": "page-26a1547e.html",
+          "title": "A retired surveyor 26a1547e",
+          "token": "tok-1e4197b15af2"
+        },
+        {
+          "file": "page-d75fdb3c.html",
+          "title": "A retired surveyor d75fdb3c",
+          "token": "tok-0bd6d02c630e"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-83240ebe.html",
+          "title": "The museum archive 83240ebe",
+          "old_token": "tok-487945d485d5",
+          "token": "tok-d006fafee38c"
+        },
+        {
+          "file": "page-a52188da.html",
+          "title": "The night shift a52188da",
+          "old_token": "tok-ed3a54ef7911",
+          "token": "tok-303c94ca4cfc"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-d4803270.html",
+          "title": "The weather station d4803270",
+          "last_token": "tok-cc59d8ddee9e"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T02:33:51Z",
       "homepage_token": "tok-61c9fecb06c1",
