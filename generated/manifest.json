@@ -9,20 +9,12 @@
       "revision": 3
     },
     {
-      "file": "page-471c1ed9.html",
-      "title": "The harbor office 471c1ed9",
-      "token": "tok-cc5a8e4e85f0",
-      "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-02T02:33:51Z",
-      "revision": 7
-    },
-    {
       "file": "page-4c41a3e9.html",
       "title": "The town library 4c41a3e9",
-      "token": "tok-c792ccd35333",
+      "token": "tok-78381fbe534f",
       "created": "2026-12-31T18:57:03Z",
-      "updated": "2027-01-01T22:47:32Z",
-      "revision": 4
+      "updated": "2027-01-02T04:04:41Z",
+      "revision": 5
     },
     {
       "file": "page-d7239bee.html",
@@ -43,10 +35,10 @@
     {
       "file": "page-78bbaf52.html",
       "title": "The harbor office 78bbaf52",
-      "token": "tok-2657f569e315",
+      "token": "tok-8184529db684",
       "created": "2027-01-01T23:32:48Z",
-      "updated": "2027-01-01T23:32:48Z",
-      "revision": 1
+      "updated": "2027-01-02T04:04:41Z",
+      "revision": 2
     },
     {
       "file": "page-83240ebe.html",
@@ -83,10 +75,10 @@
     {
       "file": "page-26a1547e.html",
       "title": "A retired surveyor 26a1547e",
-      "token": "tok-1e4197b15af2",
+      "token": "tok-d6992de860c3",
       "created": "2027-01-02T03:19:23Z",
-      "updated": "2027-01-02T03:19:23Z",
-      "revision": 1
+      "updated": "2027-01-02T04:04:41Z",
+      "revision": 2
     },
     {
       "file": "page-d75fdb3c.html",
@@ -95,9 +87,68 @@
       "created": "2027-01-02T03:19:23Z",
       "updated": "2027-01-02T03:19:23Z",
       "revision": 1
+    },
+    {
+      "file": "page-34929918.html",
+      "title": "The night bus 34929918",
+      "token": "tok-868da013d27d",
+      "created": "2027-01-02T04:04:41Z",
+      "updated": "2027-01-02T04:04:41Z",
+      "revision": 1
+    },
+    {
+      "file": "page-01968637.html",
+      "title": "The harbor office 01968637",
+      "token": "tok-45931bef10c1",
+      "created": "2027-01-02T04:04:41Z",
+      "updated": "2027-01-02T04:04:41Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T04:04:41Z",
+      "homepage_token": "tok-c09bee591f8c",
+      "created": [
+        {
+          "file": "page-34929918.html",
+          "title": "The night bus 34929918",
+          "token": "tok-868da013d27d"
+        },
+        {
+          "file": "page-01968637.html",
+          "title": "The harbor office 01968637",
+          "token": "tok-45931bef10c1"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-78bbaf52.html",
+          "title": "The harbor office 78bbaf52",
+          "old_token": "tok-2657f569e315",
+          "token": "tok-8184529db684"
+        },
+        {
+          "file": "page-26a1547e.html",
+          "title": "A retired surveyor 26a1547e",
+          "old_token": "tok-1e4197b15af2",
+          "token": "tok-d6992de860c3"
+        },
+        {
+          "file": "page-4c41a3e9.html",
+          "title": "The town library 4c41a3e9",
+          "old_token": "tok-c792ccd35333",
+          "token": "tok-78381fbe534f"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-471c1ed9.html",
+          "title": "The harbor office 471c1ed9",
+          "last_token": "tok-cc5a8e4e85f0"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T03:19:23Z",
       "homepage_token": "tok-b2ad7809ab88",
