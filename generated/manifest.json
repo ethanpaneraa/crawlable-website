@@ -65,28 +65,12 @@
       "revision": 1
     },
     {
-      "file": "page-2cdd5ae3.html",
-      "title": "A retired surveyor 2cdd5ae3",
-      "token": "tok-4b3c05c25282",
-      "created": "2027-01-02T04:49:57Z",
-      "updated": "2027-01-02T04:49:57Z",
-      "revision": 1
-    },
-    {
       "file": "page-5956778e.html",
       "title": "A stray penguin 5956778e",
       "token": "tok-f784cc912241",
       "created": "2027-01-02T04:49:57Z",
       "updated": "2027-01-02T04:49:57Z",
       "revision": 1
-    },
-    {
-      "file": "page-9b6cd0d5.html",
-      "title": "The night shift 9b6cd0d5",
-      "token": "tok-8bbb8b8d9759",
-      "created": "2027-01-02T05:35:16Z",
-      "updated": "2027-01-02T07:06:07Z",
-      "revision": 2
     },
     {
       "file": "page-48bd872a.html",
@@ -99,10 +83,10 @@
     {
       "file": "page-7e0a5bbf.html",
       "title": "The harbor office 7e0a5bbf",
-      "token": "tok-656a0e45e4ab",
+      "token": "tok-cd5355af5d94",
       "created": "2027-01-02T07:06:07Z",
-      "updated": "2027-01-02T07:06:07Z",
-      "revision": 1
+      "updated": "2027-01-02T07:51:37Z",
+      "revision": 2
     },
     {
       "file": "page-d594f7dc.html",
@@ -111,9 +95,48 @@
       "created": "2027-01-02T07:06:07Z",
       "updated": "2027-01-02T07:06:07Z",
       "revision": 1
+    },
+    {
+      "file": "page-4a7873e5.html",
+      "title": "A retired surveyor 4a7873e5",
+      "token": "tok-39f7cfe39306",
+      "created": "2027-01-02T07:51:37Z",
+      "updated": "2027-01-02T07:51:37Z",
+      "revision": 1
     }
   ],
   "runs": [
+    {
+      "time": "2027-01-02T07:51:37Z",
+      "homepage_token": "tok-6ac8069f7474",
+      "created": [
+        {
+          "file": "page-4a7873e5.html",
+          "title": "A retired surveyor 4a7873e5",
+          "token": "tok-39f7cfe39306"
+        }
+      ],
+      "updated": [
+        {
+          "file": "page-7e0a5bbf.html",
+          "title": "The harbor office 7e0a5bbf",
+          "old_token": "tok-656a0e45e4ab",
+          "token": "tok-cd5355af5d94"
+        }
+      ],
+      "deleted": [
+        {
+          "file": "page-2cdd5ae3.html",
+          "title": "A retired surveyor 2cdd5ae3",
+          "last_token": "tok-4b3c05c25282"
+        },
+        {
+          "file": "page-9b6cd0d5.html",
+          "title": "The night shift 9b6cd0d5",
+          "last_token": "tok-8bbb8b8d9759"
+        }
+      ]
+    },
     {
       "time": "2027-01-02T07:06:07Z",
       "homepage_token": "tok-76c64ca0a9eb",
